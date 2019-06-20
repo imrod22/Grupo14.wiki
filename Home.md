@@ -8,8 +8,8 @@
 * [PGP](https://docs.google.com/document/d/1SvZhpd5CNJWiVKbMFehkPQkLpMP2lu50GbedB0_f3oY/edit?ts=5cbe2055#)
 * [MER](https://www.lucidchart.com/publicSegments/view/08d833f5-d269-422a-8109-f33f1d5fb117/image.jpeg)
 
-Grupo 14 - scrum master: Imanol Rodriguez Morales.
-           scrum members: Tadeo Velis.
+Grupo 14 - scrum master: Tadeo Velis.
+           scrum members: Imanol Rodriguez Morales.
                           Hernan Leiva. 
 
 Ingeniería de Software 2.
