@@ -9,6 +9,8 @@
 * [MER](https://www.lucidchart.com/publicSegments/view/08d833f5-d269-422a-8109-f33f1d5fb117/image.jpeg)
 * [DTE v1](https://www.lucidchart.com/invitations/accept/c002121e-238a-484d-bc21-b874500568e6)
 * [DTE v2](https://www.lucidchart.com/invitations/accept/17d3f19a-11ea-404e-9979-94444eac8681)
+
+
 Grupo 14: Imanol Rodriguez Morales, Tadeo Velis.
 
 Ingeniería de Software 2.
